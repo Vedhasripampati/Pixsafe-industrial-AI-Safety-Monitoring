@@ -1,0 +1,6 @@
+venv/
+snapshots/
+violations.csv
+yolo11n.pt
+.sf/
+__pycache__/
